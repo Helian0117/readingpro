@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReadingPro"
+  short_description: "Build AI code reading indexes"
+  default_prompt: "Use $readingpro to read this project end to end and create AGENTS.md, AI_CODE_INDEX.md, and per-ID files under AI_CODE_DETAILS."
